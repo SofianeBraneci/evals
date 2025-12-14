@@ -69,70 +69,17 @@ CREATE TABLE payments (
 ```sql
 ```
 
-#### Find all products priced above 500
-
-```sql
-```
-
-#### Count total number of orders
-
-```sql
-```
-
----
-
-#### Find total orders placed by each customer
-
-```sql
-```
-
-#### Calculate total revenue per order
-
-```sql
-```
-
 #### Find customers who never placed an order
 
 ```sql
 ```
----
-
 
 #### Top 3 highest spending customers
 
 ```sql
 ```
 
-#### Find monthly revenue
-
-```sql
-
-```
-
-#### Customers who placed more than one order on the same day
-
-```sql
-```
-
----
-
-#### Products that were never sold
-
-```sql
-```
-
----
-
-#### Rank customers by total spending
-
-```
-```
-
-#### Running total of daily revenue
-
-```sql
-```
-#### Most popular product by quantity sold
+#### Find for each customer his first and last order
 
 ```sql
 
