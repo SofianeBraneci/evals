@@ -10,6 +10,7 @@ public class Challenge {
      * @return boolean, if true x,y exists otherwise false.
      */
     public static boolean exists(int k, int [] arr){
+        // example of an input 1,3,9,8,2
         return false;
     }
 
@@ -25,6 +26,11 @@ public class Challenge {
      * @return boolean, if true x,y exists otherwise false.
      */
     public static boolean isThereAWay(char [][] grid){
+        /* example :
+            {'S', 'S', 'X'}
+            {'X', 'S', 'S'}
+            {'S', 'S', 'G'}
+         */
         return false;
     }
 }

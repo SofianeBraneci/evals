@@ -68,7 +68,10 @@ CREATE TABLE payments (
 
 ```sql
 ```
+#### Find all products priced above 500
+```
 
+```
 #### Find customers who never placed an order
 
 ```sql
@@ -79,8 +82,6 @@ CREATE TABLE payments (
 ```sql
 ```
 
-#### Find for each customer his first and last order
-
+#### Customers who placed more than one order on the same day
 ```sql
-
 ```
